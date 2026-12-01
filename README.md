@@ -11,6 +11,11 @@ I have experience in cloud computing, low-code platforms, and technology communi
 - **Support & Tools:** Hardware and software troubleshooting, software installation, user support, Shopify, Square, Adobe & Corel design software, Constant Contact
 - **Professional:** Project management, analytical skills, communication, teamwork
 
+## My Projects
+Explore my programming and technology projects:
+
+- [PHP & Web Development](https://github.com/Tsmith4666/IT-Projects/tree/main/PHP-Web-Development)
+- [Java Programming](https://github.com/Tsmith4666/IT-Projects/tree/main/Java-Programming)
 
 ## Contact
 You can reach me at [LinkedIn](https://www.linkedin.com/tracey-smith-SCC-UNCP) or [GitHub](https://github.com/Tsmith4666).
